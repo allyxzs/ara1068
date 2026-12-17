@@ -1,0 +1,10 @@
+{
+  "lines": [
+    {"line": "Line 1 · Central", "crowding": 8.5, "maintenance": 6.0, "safety": 5.5, "punctuality": 7.0},
+    {"line": "Line 2 · North", "crowding": 4.0, "maintenance": 8.8, "safety": 6.5, "punctuality": 5.0},
+    {"line": "Line 3 · Harbor", "crowding": 6.0, "maintenance": 5.0, "safety": 9.2, "punctuality": 4.0},
+    {"line": "Line 4 · University", "crowding": 3.0, "maintenance": 2.5, "safety": 2.0, "punctuality": 3.5},
+    {"line": "Line 5 · Airport Link", "crowding": 9.5, "maintenance": 9.0, "safety": 8.5, "punctuality": 9.0},
+    {"line": "Line 6 · Riverside", "crowding": 5.5, "maintenance": 4.5, "safety": 4.0, "punctuality": 6.0}
+  ]
+}
